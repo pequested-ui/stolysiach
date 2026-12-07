@@ -1,0 +1,237 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #ffffff;
+    color: #222222;
+}
+
+/* --- ENCABEZADO --- */
+.banner {
+    background-color: #16223f;
+    background-image: radial-gradient(#263866 1px, transparent 1px);
+    background-size: 20px 20px;
+    color: #ffffff;
+    padding: 45px 60px 25px 60px;
+    border-bottom: 4px solid #2b3e6e;
+}
+
+.banner h1 {
+    font-size: 3.8rem;
+    font-weight: 800;
+    margin-bottom: 15px;
+    letter-spacing: 0.5px;
+}
+
+.banner nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.banner nav a {
+    color: #e2e8f0;
+    text-decoration: none;
+    font-size: 1.15rem;
+    transition: color 0.2s;
+}
+
+.banner nav a:hover {
+    color: #2ec273;
+}
+
+/* --- ESTRUCTURA PRINCIPAL --- */
+.container {
+    display: flex;
+    align-items: stretch;
+}
+
+/* --- BARRA LATERAL IZQUIERDA --- */
+.sidebar {
+    width: 30%;
+    min-width: 290px;
+    max-width: 360px;
+    background-color: #2ec273;
+    /* Verde esmeralda */
+    display: flex;
+    flex-direction: column;
+}
+
+.photo-box {
+    background-color: #e3e2dd;
+    /* Fondo gris claro detrás del retrato */
+    padding: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.photo-box img {
+    width: 100%;
+    max-width: 260px;
+    aspect-ratio: 3 / 4;
+    border-radius: 50%;
+    /* Forma ovalada igual a la imagen */
+    border: 4px solid #c7c4ba;
+    object-fit: cover;
+}
+
+.author-info {
+    padding: 30px;
+    color: #0b1911;
+}
+
+.author-info h2 {
+    font-size: 2.1rem;
+    font-weight: 800;
+    line-height: 1.15;
+    margin-bottom: 10px;
+}
+
+.real-name {
+    font-style: italic;
+    font-size: 1rem;
+    margin-bottom: 28px;
+}
+
+.bio-block {
+    margin-bottom: 25px;
+}
+
+.bio-block h4 {
+    font-size: 1.15rem;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.years {
+    font-size: 1.6rem;
+    font-weight: 400;
+}
+
+.bio-desc {
+    font-size: 0.98rem;
+    line-height: 1.5;
+    margin-bottom: 28px;
+}
+
+.other-works {
+    padding-left: 20px;
+    font-size: 0.98rem;
+    line-height: 1.6;
+}
+
+/* --- CONTENIDO DERECHO --- */
+.content {
+    width: 70%;
+    padding: 45px 65px;
+}
+
+.content article {
+    margin-bottom: 40px;
+}
+
+.content h3 {
+    color: #2ec273;
+    font-size: 1.75rem;
+    font-weight: 800;
+    margin-bottom: 14px;
+}
+
+.year-text {
+    font-size: 1.45rem;
+}
+
+.characters-list {
+    padding-left: 22px;
+    line-height: 1.7;
+    font-size: 1.05rem;
+}
+
+/* Subsecciones del argumento */
+.plot-step {
+    padding-left: 35px;
+    margin-bottom: 22px;
+}
+
+.plot-step h4 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 6px;
+    color: #111111;
+}
+
+.plot-step p {
+    line-height: 1.6;
+    font-size: 1.05rem;
+    color: #2b2b2b;
+}
+
+/* Bloque de Cita con línea amarilla */
+.quote-box {
+    padding-left: 25px;
+}
+
+.quote-box blockquote {
+    border-left: 4px solid #f1c40f;
+    /* Línea vertical amarilla */
+    padding-left: 16px;
+    font-style: italic;
+    font-size: 1.08rem;
+    line-height: 1.6;
+    color: #222222;
+    margin-bottom: 14px;
+}
+
+.quote-caption {
+    padding-left: 130px;
+    font-size: 1.05rem;
+    line-height: 1.5;
+    color: #222222;
+}
+
+.problem-text {
+    font-size: 1.08rem;
+    line-height: 1.6;
+}
+
+/* --- PIE DE PÁGINA --- */
+.footer {
+    background-color: #000000;
+    color: #ffffff;
+    padding: 25px 30px;
+    font-size: 0.95rem;
+}
+
+/* --- ADAPTABLE A MÓVILES --- */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .sidebar,
+    .content {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .content {
+        padding: 30px 25px;
+    }
+
+    .plot-step {
+        padding-left: 10px;
+    }
+
+    .quote-caption {
+        padding-left: 20px;
+    }
+}
